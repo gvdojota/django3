@@ -1,0 +1,26 @@
+[
+    {
+        "model": "catalogo.produto",
+        "pk":2,
+        "fields":{
+            "nome":"Camiseta",
+            "descricao":"Camiseta 100% Algodao",
+            "preco":59.99,
+            "estoque":50,
+            "data_cadastro":"2025-08-15T20:57:00Z"
+        }
+    }, 
+
+    { 
+        "model": "catalogo.produto",
+        "pk":2,
+        "fields":{
+            "nome":"Bone",
+            "descricao":"Bone",
+            "preco":29.99,
+            "estoque":50,
+            "data_cadastro":"2025-08-15T20:57:00Z"
+        }
+    }
+
+]
